@@ -1,0 +1,86 @@
+[
+ {
+  "name": "hwpfill",
+  "url": "https://github.com/qorud02/hwpfill",
+  "description_en": "Fill Korean HWP/HWPX forms from a spreadsheet and stamp signatures without Hancom Office",
+  "description_ko": "한글 양식 엑셀 명단으로 채우기, 도장·서명 넣기",
+  "kind": "document tool"
+ },
+ {
+  "name": "jiwon-mcp",
+  "url": "https://github.com/qorud02/jiwon-mcp",
+  "description_en": "MCP server that searches Korean government grants, startup programs and benefits with eligibility checks",
+  "description_ko": "지원금 비서 MCP 서버 소스",
+  "kind": "MCP server"
+ },
+ {
+  "name": "shop-entrance-ramp-drawings",
+  "url": "https://github.com/qorud02/shop-entrance-ramp-drawings",
+  "description_en": "112 free CAD drawings (DWG, DXF, PDF) of wheelchair ramps for shop entrances in Korea",
+  "description_ko": "가게 출입구 경사로 CAD 도면 112장, 휠체어 유아차 턱 높이 3~30cm, 도로점용허가 신청용 설계도면",
+  "kind": "open drawings"
+ },
+ {
+  "name": "fnb-margin-kit",
+  "url": "https://github.com/qorud02/fnb-margin-kit",
+  "description_en": "Menu contribution and sales-mix reports from a cost CSV for cafes and restaurants",
+  "description_ko": "카페·식당 메뉴 원가와 마진 계산",
+  "kind": "food-service tool"
+ },
+ {
+  "name": "public-data-sentinel",
+  "url": "https://github.com/qorud02/public-data-sentinel",
+  "description_en": "Offline validation of CSV, TSV and JSON public-data files against an explicit contract",
+  "description_ko": "공공데이터 파일 형식 검사",
+  "kind": "data tool"
+ },
+ {
+  "name": "json-repr-probe",
+  "url": "https://github.com/qorud02/json-repr-probe",
+  "description_en": "Finds CLI bugs caused by JSON key order, whitespace and character escapes",
+  "description_ko": "JSON 표기 차이로 생기는 오류 찾기",
+  "kind": "developer tool"
+ },
+ {
+  "name": "junit-evidence-gate",
+  "url": "https://github.com/qorud02/junit-evidence-gate",
+  "description_en": "Checks JUnit testcase counts and contradictions before accepting a CI report",
+  "description_ko": "시험 결과 보고서의 모순 검사",
+  "kind": "developer tool"
+ },
+ {
+  "name": "erdos-295-k18",
+  "url": "https://github.com/qorud02/erdos-295-k18",
+  "description_en": "Exact Egyptian-fraction certificates: k(18) ≤ 34, k(19) ≤ 36, k(20) ≤ 38, k(21) ≤ 39 (Erdős problem 295, OEIS A192881)",
+  "description_ko": "이집트 분수, 에르되시 295번 문제 상한 증명",
+  "kind": "research"
+ },
+ {
+  "name": "bootstrap-ci-replication",
+  "url": "https://github.com/qorud02/bootstrap-ci-replication",
+  "description_en": "Replication of small-sample bootstrap confidence-interval calibration (Zenodo 10.5281/zenodo.23298767)",
+  "description_ko": "부트스트랩 신뢰구간 재현 연구",
+  "kind": "research"
+ },
+ {
+  "name": "cafe-replenishment-simulation",
+  "url": "https://github.com/qorud02/cafe-replenishment-simulation",
+  "description_en": "Simulation of shared-ingredient cafe replenishment with pack size and expiry (Zenodo 10.5281/zenodo.23298824)",
+  "description_ko": "카페 식자재 발주·재고 모의실험",
+  "kind": "research"
+ },
+ {
+  "name": "robert1995-truncated-normal-replication",
+  "url": "https://github.com/qorud02/robert1995-truncated-normal-replication",
+  "description_en": "Independent reproduction of the acceptance probabilities in Robert (1995)",
+  "description_ko": "절단 정규분포 표집 재현 연구",
+  "kind": "research"
+ },
+ {
+  "name": "research-evaluation-counterexamples",
+  "url": "https://github.com/qorud02/research-evaluation-counterexamples",
+  "description_en": "Synthetic counterexamples for testing computational research evaluation code",
+  "description_ko": "연구 평가 코드의 반례 모음",
+  "kind": "research"
+ }
+]

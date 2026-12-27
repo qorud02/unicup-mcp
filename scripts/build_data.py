@@ -4,7 +4,7 @@ import json, re, sys
 from pathlib import Path
 
 SITE = "https://unicupcompany.com"
-KIND = [("/services/", "service"), ("/grants/", "service"), ("/training/", "service"), ("/en/korea-brief/", "service"),
+KIND = [("/services/", "service"), ("/grants/", "service"), ("/training/", "service"), ("/survey/", "service"), ("/en/korea-brief/", "service"),
         ("/people/", "person"), ("/en/people/", "person"), ("/media/", "press"), ("/en/media/", "press"), ("/en/news/", "news"),
         ("/insights/", "article"), ("/en/insights/", "article")]
 CATEGORY = {"선정·수상": "selections_and_awards", "책·글·논문": "publications", "위촉·심사": "appointments", "보도·인터뷰": "press", "공개 코드 기여": "open_source", "회사": "company"}

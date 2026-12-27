@@ -172,6 +172,13 @@ async def ai_catalog(request: Request) -> Response:
     return _json(AI_CATALOG, "application/ai-catalog+json")
 
 
+@mcp.custom_route("/mcp/.well-known/glama.json", methods=["GET"])
+async def glama(request: Request) -> Response:
+    """Glama 목록의 소유 확인. 값은 환경 변수 GLAMA_CLAIM으로 넣는다."""
+    claim = os.environ.get("GLAMA_CLAIM")
+    return _json({"$schema": "https://glama.ai/mcp/schemas/connector.json", "claim": claim}, "application/json") if claim else Response(status_code=404)
+
+
 @mcp.custom_route("/llms.txt", methods=["GET"])
 async def llms(request: Request) -> PlainTextResponse:
     lines = ["# Unicup Company (주식회사 유니컵컴퍼니)", "", "> 소상공인을 위한 AI사장님을 만드는 한국 소프트웨어 회사입니다. 이 주소는 AI 에이전트가 회사에 대해 묻는 창구입니다.", "",
